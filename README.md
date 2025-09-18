@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🥗 Diyetisyen Web Sitesi
 
-## Getting Started
+Modern ve responsive tasarıma sahip profesyonel diyetisyen web sitesi. Next.js ve Tailwind CSS kullanılarak geliştirilmiştir.
 
-First, run the development server:
+## 🌟 Özellikler
+
+- **Modern Tasarım**: Responsive ve kullanıcı dostu arayüz
+- **Hızlı Performans**: Next.js App Router ile optimize edilmiş
+- **Mobil Uyumlu**: Tüm cihazlarda mükemmel görünüm
+- **SEO Optimizasyonu**: Arama motorları için optimize edilmiş
+- **İletişim Formu**: Randevu talebi ve iletişim formu
+- **Harita Entegrasyonu**: Google Maps ile konum gösterimi
+- **Sosyal Medya**: Sosyal medya bağlantıları
+
+## 📱 Sayfalar
+
+- **Ana Sayfa**: Hero section, hizmetler özeti ve istatistikler
+- **Hakkımda**: Diyetisyen hakkında detaylı bilgiler, eğitim ve deneyim
+- **Hizmetler**: Sunulan tüm hizmetler ve detayları
+- **İletişim**: Randevu formu, iletişim bilgileri ve harita
+
+## 🚀 Kurulum
+
+Projeyi yerel ortamınızda çalıştırmak için:
 
 ```bash
+# Bağımlılıkları yükleyin
+npm install
+
+# Geliştirme sunucusunu başlatın
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açarak sonucu görebilirsiniz.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Teknolojiler
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Font**: Geist Font Family
+- **Icons**: Heroicons (SVG)
+- **Maps**: Google Maps Embed API
+- **Language**: TypeScript
 
-## Learn More
+## 📁 Proje Yapısı
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── page.tsx          # Ana sayfa
+│   ├── hakkimda/
+│   │   └── page.tsx      # Hakkımda sayfası
+│   ├── hizmetler/
+│   │   └── page.tsx      # Hizmetler sayfası
+│   ├── iletisim/
+│   │   └── page.tsx      # İletişim sayfası
+│   ├── globals.css       # Global CSS stilleri
+│   └── layout.tsx        # Ana layout
+└── components/
+    └── Navigation.tsx    # Navigation bileşeni
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Tasarım Özellikleri
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Renk Paleti**: Emerald (yeşil) ana renk teması
+- **Typography**: Modern ve okunabilir font seçimi
+- **Animasyonlar**: Smooth geçişler ve hover efektleri
+- **Cards**: Modern kart tasarımları
+- **Forms**: Kullanıcı dostu form tasarımları
 
-## Deploy on Vercel
+## 🔧 Geliştirme
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Projeyi geliştirmek için:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# Kod değişikliklerini izleyin
+npm run dev
+
+# Production build oluşturun
+npm run build
+
+# Production sunucusunu başlatın
+npm start
+```
+
+## 📦 Deployment
+
+Bu Next.js uygulamasını deploy etmenin en kolay yolu [Vercel Platform](https://vercel.com/new) kullanmaktır.
+
+Detaylı deployment bilgileri için [Next.js deployment dokümantasyonu](https://nextjs.org/docs/app/building-your-application/deploying)na bakabilirsiniz.
+
+---
+
+**Not**: Bu proje profesyonel bir diyetisyen web sitesi şablonudur. İçerik ve iletişim bilgileri örnek amaçlıdır.
